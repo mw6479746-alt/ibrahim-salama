@@ -1,0 +1,7 @@
+{
+  "hosting": {
+    "site": "ibrahim-salama-cosmetics",
+    "public": ".",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"]
+  }
+}
